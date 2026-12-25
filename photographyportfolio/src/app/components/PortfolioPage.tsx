@@ -15,9 +15,9 @@ export default async function PortfolioPage({
         }
 
         return (
-            <main className="flex flex-col text-center justify-center">
+            <main className="flex flex-col text-center justify-center py-30">
                 <h1 className="text-4xl font-bold mb-4">{portfolio.title}</h1>
-                <p>{portfolio.intro}</p>
+                <p className="text-lg mb-8">{portfolio.intro}</p>
                 <PortfolioGallery photos={portfolio.photos} />
             </main>
         )
