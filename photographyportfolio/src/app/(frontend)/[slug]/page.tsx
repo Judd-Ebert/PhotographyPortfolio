@@ -1,4 +1,4 @@
-import PortfolioPage from "@/app/components/PortfolioPage";
+import PortfolioPage from "@/app/(frontend)/components/PortfolioPage";
 import { Suspense } from "react";
 
 export default async function Portfolio({
