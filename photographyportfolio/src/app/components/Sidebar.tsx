@@ -8,9 +8,9 @@ export default function Sidebar() {
             <Link className="brand text-2xl font-semibold" href="/">PIPER ANGELL/SIGNATURE</Link>
 
             <nav aria-label="Portfolios" className="flex flex-col gap-5 py-10 ">
-                <Link href="/portfolio1">portfolio 1</Link>
-                <Link href="/portfolio2">portfolio 2</Link>
-                <Link href="/portfolio3">portfolio 3</Link>
+                <Link href="/portfolio/signature">portfolio 1</Link>
+                <Link href="/portfolio/thingy2">portfolio 2</Link>
+                <Link href="/portfolio/thingy3">portfolio 3</Link>
             </nav>
             <div className="p-10"></div>
 

@@ -1,9 +1,7 @@
-import Sidebar from "./components/Sidebar";
 
 export default function Home() {
   return (
     <div className="flex flex-row bg-background">
-      <Sidebar />
       <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-background sm:items-start">
         <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
           <p>test</p>
